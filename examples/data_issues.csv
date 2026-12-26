@@ -1,0 +1,4 @@
+piece_id,reason,detail
+P10,EVENT_AFTER_PASS,Reopened inspections require explicit stage/session identifiers
+P12,BEFORE_COMPLETION,E15
+P99,ORPHAN_EVENT,E16

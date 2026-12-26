@@ -1,0 +1,12 @@
+As of: 2026-12-01T14:00:00Z
+completed: 12
+eligible_first_inspected: 9
+first_pass: 5
+first_fail: 4
+recovered: 1
+open_rework: 3
+uninspected: 1
+quarantined: 2
+Identical duplicate events ignored: 1
+Data issue rows: 3
+First-pass yield is conditional on valid inspected pieces; inspect coverage before comparing lines.

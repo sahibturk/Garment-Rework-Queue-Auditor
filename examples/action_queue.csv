@@ -1,0 +1,7 @@
+piece_id,order_id,line,style,status,due_at,overdue_hours,first_fail_at,fail_attempts,last_defect,action
+P03,ORDER-1,L1,SHIRT,OPEN_REWORK,2026-12-01T12:00:00Z,2.0,2026-12-01T09:10:00Z,2,PUCKERING,"Locate failed piece, repair and verify by reinspection"
+P05,ORDER-1,L1,SHIRT,OPEN_REWORK,2026-12-01T12:00:00Z,2.0,2026-12-01T09:20:00Z,1,OPEN-SEAM,"Locate failed piece, repair and verify by reinspection"
+P07,ORDER-1,L1,SHIRT,UNINSPECTED,2026-12-01T12:00:00Z,2.0,,0,,Locate piece and perform first inspection
+P09,ORDER-2,L2,SHIRT,OPEN_REWORK,2026-12-01T16:00:00Z,0,2026-12-01T09:40:00Z,1,SKIPPED-STITCH,"Locate failed piece, repair and verify by reinspection"
+P10,ORDER-2,L2,SHIRT,QUARANTINED,2026-12-01T16:00:00Z,0,,0,,Reconcile inspection trail before releasing
+P12,ORDER-2,L2,SHIRT,QUARANTINED,2026-12-01T16:00:00Z,0,,0,,Reconcile inspection trail before releasing
